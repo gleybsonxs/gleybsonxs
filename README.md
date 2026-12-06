@@ -21,7 +21,7 @@
   <img align="center" alt="Gley-PY" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-plain.svg"/>
   <img align="center" alt="Gley-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="Gley-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="rigth" alt="program-gif"  width="100" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3YzNDd6MGU0a3dsd3BoMnFucTF5dXV4ZHh3a255ZmplNnRnNW1rdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
+  <img align="right" alt="program-gif"  width="100" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3YzNDd6MGU0a3dsd3BoMnFucTF5dXV4ZHh3a255ZmplNnRnNW1rdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
 </div>
 
 ##
