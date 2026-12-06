@@ -11,8 +11,8 @@
   ## Gleybson Xavier | Tecnologia & Desenvolvimento
 <div>
   <a href="https://github.com/gleybsonxs">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=gleybsonxs&show_icons=true&theme=outrun&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gleybsonxs&layout=compact&langs_count=16&theme=outrun"/>
+    <img height="140em" src="https://github-stats-extended.vercel.app/api?username=gleybsonxs&show_icons=true&theme=outrun&include_all_commits=true&count_private=true"/>
+    <img height="140em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gleybsonxs&layout=compact&langs_count=16&theme=outrun"/>
   </a>
 </div>
 
