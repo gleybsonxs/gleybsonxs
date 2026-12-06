@@ -26,7 +26,7 @@
 ##
 
 <div>
-  <img align="center" alt="program-gif"  height="30" width="40" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3YzNDd6MGU0a3dsd3BoMnFucTF5dXV4ZHh3a255ZmplNnRnNW1rdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
+  <img align="center" alt="program-gif"  width="300" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3YzNDd6MGU0a3dsd3BoMnFucTF5dXV4ZHh3a255ZmplNnRnNW1rdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
 </div>
 
 ##
